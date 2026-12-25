@@ -1,0 +1,58 @@
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* ID Selector */
+#main-header {
+    background-color: #176b5b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* Element Selector */
+h2 {
+    color: #176b5b;
+}
+
+/* Class Selector */
+.add-expense {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Input Styling */
+.add-expense input,
+.add-expense select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Class Selector */
+.your-expenses {
+    background-color: #e3f2ed;
+    padding: 20px;
+    border: 1px solid #c8dfd8;
+    border-radius: 8px;
+}
+
+.your-expenses p {
+    color: #666;
+}
